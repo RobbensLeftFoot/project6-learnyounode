@@ -1,5 +1,4 @@
 // Exercise 8: HTTP COLLECT
-// Source: learnyounode hints (approach 1), https://nodejs.org/api/http.html#httpgeturl-options-callback
 
 // Load the built-in http module
 const http = require('http');
@@ -17,7 +16,7 @@ http.get(process.argv[2], function (response) {
     allData += chunk;
   });
 
-  // "end" fires once all chunks have arrived; now print the results
+
   response.on('end', function () {
     console.log(allData.length); // Number of characters
     console.log(allData);        // The full text

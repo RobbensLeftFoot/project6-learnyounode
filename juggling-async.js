@@ -1,5 +1,4 @@
 // Exercise 9: JUGGLING ASYNC
-// Source: learnyounode hints, https://nodejs.org/api/http.html#httpgeturl-options-callback
 
 // Load the built-in http module
 const http = require('http');
@@ -10,7 +9,6 @@ const results = [];
 // Counts how many requests have finished
 let count = 0;
 
-// Fetch one URL and save its data at position "index"
 function getUrl(index) {
   http.get(process.argv[2 + index], function (response) {
     response.setEncoding('utf8');
@@ -38,7 +36,6 @@ function getUrl(index) {
   }).on('error', console.error);
 }
 
-// Start all 3 requests (URLs are process.argv[2], [3], [4])
 for (let i = 0; i < 3; i++) {
   getUrl(i);
 }

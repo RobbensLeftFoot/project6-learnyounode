@@ -1,6 +1,4 @@
 // Exercise 12: HTTP UPPERCASERER
-// Source: learnyounode hints, https://nodejs.org/api/http.html#httpcreateserveroptions-requestlistener
-// (built-in stream events used instead of the through2-map package)
 
 // Load the built-in http module
 const http = require('http');

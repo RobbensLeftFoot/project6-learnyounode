@@ -1,7 +1,6 @@
 // Exercise 10: TIME SERVER
-// Source: learnyounode hints, https://nodejs.org/api/net.html#netcreateserveroptions-connectionlistener
 
-// Load the built-in net module (for raw TCP servers)
+// Load the built-in net module 
 const net = require('net');
 
 // Add a leading zero to single-digit numbers (9 -> "09")
@@ -9,11 +8,11 @@ function zeroFill(num) {
   return (num < 10 ? '0' : '') + num;
 }
 
-// Build the date string in "YYYY-MM-DD hh:mm" format
+// Build the date
 function now() {
   const d = new Date();
   return d.getFullYear() + '-' +
-    zeroFill(d.getMonth() + 1) + '-' + // getMonth() starts at 0, so add 1
+    zeroFill(d.getMonth() + 1) + '-' + 
     zeroFill(d.getDate()) + ' ' +
     zeroFill(d.getHours()) + ':' +
     zeroFill(d.getMinutes());
