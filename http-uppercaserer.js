@@ -1,4 +1,3 @@
-
 // Load Node's built-in http module, which lets us create a web server
 const http = require('http');
 
